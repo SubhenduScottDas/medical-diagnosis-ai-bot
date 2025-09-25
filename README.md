@@ -50,7 +50,7 @@ The outputs are then combined and summarized into **three possible health issues
     pip install -r requirements.txt
     ```
 3. **Set up your API credentials:**
-    - Create a file named apikey.env in the project root.
+    - Create a file named .env in the project root.
     - Add your OpenAI (or other LLM provider) credentials:
     ```bash
     OPENAI_API_KEY=your_api_key_here

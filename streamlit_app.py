@@ -3,7 +3,7 @@ from utils.agents import Cardiologist, Psychologist, Pulmonologist, Multidiscipl
 import os
 from dotenv import load_dotenv
 
-load_dotenv(dotenv_path="apikey.env")
+load_dotenv(dotenv_path=".env")
 os.environ["OPENAI_API_KEY"] = os.getenv("OPENAI_API_KEY")
 
 st.title("Medical Diagnosis Chatbot")

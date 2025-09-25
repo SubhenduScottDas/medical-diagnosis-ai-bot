@@ -8,7 +8,7 @@ import json, os
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 # Loading API key from a dotenv file.
-load_dotenv(dotenv_path='apikey.env')
+load_dotenv(dotenv_path='.env')
 
 # read the medical report
 report_path = os.path.join("Medical Reports", "Medical Report - Michael Johnson - Panic Attack Disorder.txt")
